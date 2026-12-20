@@ -1,1 +1,2 @@
 print("Ezzayak")
+print("lol")
